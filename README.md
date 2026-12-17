@@ -38,4 +38,4 @@ git push
 
 Version 1.0 - Initial prototype completed.
 
-Currently improving the project structure and features.
+ClausePilot AI is actively developing new features.
